@@ -128,7 +128,7 @@ public class Mutex <: UniqueLock & PctSyncKey {
  * Condition waits are a lock-depth-one protocol (like the underlying
  * runtime wait): wait with the owner lock held exactly once.
  */
-public class PctCondition <: Condition {
+internal class PctCondition <: Condition {
     private let inner: Condition
     private let lockKey: Object
     private let releaseInner: () -> Unit
